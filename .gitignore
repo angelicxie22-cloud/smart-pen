@@ -1,0 +1,40 @@
+# macOS and local editors
+.DS_Store
+._*
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Arduino build artifacts
+/output/firmware/
+/output/FSR_BLE_Test/
+/output/FSR_USB_Test/
+build/
+*.elf
+*.map
+*.hex
+*.bin
+*.uf2
+*.zip
+
+# Local recordings, derived reports and credentials
+/output/FSR记录/
+/output/ble_data/
+*.csv
+*.log
+.env
+.env.*
+*.pem
+*.key
+
+# Superseded illustration with incorrect wiring
+/output/XIAO新手接口示意图.png
